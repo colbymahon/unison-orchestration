@@ -14,6 +14,7 @@ model's ungrounded assertion did not contain any ground-truth tokens.
 
 | Date | `gpt-4o` | `gpt-4o-mini` | Token Δ |
 |---|---|---|---|
+| [2026-12-05](benchmarks/reports/2026-12-05.md) **37.5/100** | **24.2/100** | 100.0% |
 | [2026-12-04](benchmarks/reports/2026-12-04.md) **29.2/100** | **24.2/100** | 100.0% |
 | [2026-12-03](benchmarks/reports/2026-12-03.md) **0.0/100** | **0.0/100** | 100.0% |
 | [2026-12-01](benchmarks/reports/2026-12-01.md) **0.0/100** | **0.0/100** | 100.0% |
